@@ -1,0 +1,222 @@
+{
+  "seeds": [
+    7,
+    17,
+    23,
+    42,
+    1337
+  ],
+  "targets": [
+    "hmc",
+    "isruc",
+    "shhs_ahi_lt5",
+    "sleepedf"
+  ],
+  "bin_edges": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "bin_labels": [
+    "[0,0.2)",
+    "[0.2,0.4)",
+    "[0.4,0.6)",
+    "[0.6,0.8)",
+    "[0.8,1]"
+  ],
+  "n_recordings_per_backbone": {
+    "cnn_transformer": 740,
+    "usleep": 740
+  },
+  "gamma": "mean recording gamma across five source training seeds",
+  "delta_f1": "mean across seeds of recording PASF macro-F1 minus matched source-only macro-F1",
+  "f1_definition": "repository macro-F1: sklearn average=macro, union of true/predicted classes, zero_division=0",
+  "ntr": "fraction of recordings with seed-mean delta_F1 < -1e-12; seed_negative_mean is sensitivity",
+  "ci": "paired recording percentile bootstrap stratified by target; bins retain observed target proportions",
+  "statistical_unit": "recording; historical subject_id is a recording key, not a verified participant identifier; participant clustering not modeled",
+  "bootstrap_samples": 10000,
+  "permutations": 20000,
+  "correlation": "unbinned recordings; global Spearman and domain-fixed-effect partial Spearman",
+  "multiplicity": "Holm correction across all 24 backbone/scope/outcome correlations",
+  "limitation": "gamma is an energy fraction, not a reliability coefficient; downstream association neither directly validates nor invalidates this definition",
+  "oracle_target_labels_used": true,
+  "oracle_is_upper_bound": false,
+  "input_provenance": [
+    {
+      "path": "runs/usleep_pasf_paired_recording_stats/paired_metrics_by_seed_recording.csv",
+      "sha256": "bf09c487b9e0151efb6655847b3d1f8e13afb7ec19a65f9768d45bafd02dec9d"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed7/hmc/recording_diagnostics.csv",
+      "sha256": "e57f6bbd4cbe16a69e058c179b0fe1b0b0e1eed8d46b21f5e11701773430e002"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed7/isruc/recording_diagnostics.csv",
+      "sha256": "6f7909a81c275b1946193d9ec90eb713f173ecf283c1c99a08d4b115e95999eb"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed7/shhs_ahi_lt5/recording_diagnostics.csv",
+      "sha256": "013c71eb3e274472d34bec573c32963f29563e7f5e64c358740633809a45c54d"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed7/sleepedf/recording_diagnostics.csv",
+      "sha256": "e529a538ad677e70d1928bbf5ea5bd201d340294cd9358890f947a284f59b924"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed17/hmc/recording_diagnostics.csv",
+      "sha256": "c5780c3f56108ac5025a374bc9b887f61aed1e610cea10ae559a97de925b5e94"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed17/isruc/recording_diagnostics.csv",
+      "sha256": "a25a7b8b8df60812d28244055e209d36316d4a002d758982109a22979af9f948"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed17/shhs_ahi_lt5/recording_diagnostics.csv",
+      "sha256": "bb409afd705d706c89c79a1441f6e4a3df18dbb4ac27c70e04f1cc83d4f4bf20"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed17/sleepedf/recording_diagnostics.csv",
+      "sha256": "db2054439ad9261dc01f62454e01c66d3519ff6894300254af654f0a82d7c84e"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed23/hmc/recording_diagnostics.csv",
+      "sha256": "a0e53701c6a5071ce8ce7e70c3a02ea842e4ae320b65fb9b0b23790d621b9ebd"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed23/isruc/recording_diagnostics.csv",
+      "sha256": "cd241d8b24c8131a656da7d5f8043bde27d1bb70d7a22f14ad905e0c50ae77c1"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed23/shhs_ahi_lt5/recording_diagnostics.csv",
+      "sha256": "741c2eeada93cf76119238352b55a9ad80223d25ef8f0287a076c1097d20dbce"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed23/sleepedf/recording_diagnostics.csv",
+      "sha256": "0f4bc341b21d4fe87860c2c0d891ec545a18ca5906fdc97dcbdde8a674f8d0fa"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed42/hmc/recording_diagnostics.csv",
+      "sha256": "6a09bdc508e8c4ab48bdf50fc4b88426ad0879582b95278ab05ffd86e1006468"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed42/isruc/recording_diagnostics.csv",
+      "sha256": "e85fac29e7db2758482eb9ecc60d7a2068b13ef22e0787bd6118654ebff77e8a"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed42/shhs_ahi_lt5/recording_diagnostics.csv",
+      "sha256": "bd08fdc991086e509a55b1beff1af6b1d7732b319090c164a1f49d181fc8dcba"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed42/sleepedf/recording_diagnostics.csv",
+      "sha256": "fb764fbd94d9c5711123b4e9d13e2a8a22c7138d9b4bf2932cda16a8d9b39c9d"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed1337/hmc/recording_diagnostics.csv",
+      "sha256": "bb9dcf0d2abfccf28f6ef8e539261494673ee9b6781b67765df9ec6331bc6fb1"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed1337/isruc/recording_diagnostics.csv",
+      "sha256": "93c7da36b3c1274e5d3abae93b96d71da1af442f996c07487d5f34055d7f890b"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed1337/shhs_ahi_lt5/recording_diagnostics.csv",
+      "sha256": "21522b7cde8af797fd398550acef7e6fa71d57930c10bc14bb0250cbfecd0946"
+    },
+    {
+      "path": "runs/pasf_shared_energy_multiseed/seed1337/sleepedf/recording_diagnostics.csv",
+      "sha256": "f8f1ead2c8595c2eeb0a1ce247e9ccae532f5c20119ff6a19e662b7b9937059b"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_paired_recording_stats/paired_metrics_by_seed_recording.csv",
+      "sha256": "abd905e45a9e123622d6add58c39d1c8568a59ae35cc70367bf02d3660348d03"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed7/hmc/recording_diagnostics.csv",
+      "sha256": "0a142f1b0c46b55a1433d7925e0493ff9a055fda3924165868ae23f90472e29c"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed7/isruc/recording_diagnostics.csv",
+      "sha256": "97269ef1b5e729210a2a135296157f1b9bc2cbca80661d6b160464e30161520c"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed7/shhs_ahi_lt5/recording_diagnostics.csv",
+      "sha256": "54cf07e71148c3e6ba9d2160c007c579d8dfe49191ed7c51f838f2450f05da96"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed7/sleepedf/recording_diagnostics.csv",
+      "sha256": "e1f30d5203f23dc1705bfa0cc950e7c40e6c9126d42e04a92a94193dfd45f041"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed17/hmc/recording_diagnostics.csv",
+      "sha256": "2c845a77dbb2acd9a50d0c8660efdc59d6f8cbdebd8e5a9423ff0054c1e94209"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed17/isruc/recording_diagnostics.csv",
+      "sha256": "8d3e01f51119700fdda670c8e4d88498d31850b171d567692ae41778b94aecf5"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed17/shhs_ahi_lt5/recording_diagnostics.csv",
+      "sha256": "254be1bfa47c2bacb00bd105ed51ee6b902baa6767a7ba4a0f9b9f4bd43b90fd"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed17/sleepedf/recording_diagnostics.csv",
+      "sha256": "a983060c9a51b15dc0f7631907563e7296c7927de94e8c3715b911a98381fa85"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed23/hmc/recording_diagnostics.csv",
+      "sha256": "17e0dba9e206b62ff23d207e25fee1c668a695cbc663e27c24d7007f70132493"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed23/isruc/recording_diagnostics.csv",
+      "sha256": "ecd0b2a7c89715569140795e00d4f9f647f03204ac73f7cbad28380926eabd22"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed23/shhs_ahi_lt5/recording_diagnostics.csv",
+      "sha256": "12c84c28fea4759db61dfd9b81f9a5eee59d9ce8a57779b0e09dbef61ee37721"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed23/sleepedf/recording_diagnostics.csv",
+      "sha256": "7cb180fc72a8d377796f9f91fab2e13463e7b16c6d6e477443f400e04072729a"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed42/hmc/recording_diagnostics.csv",
+      "sha256": "ef6f63c889183840edf4a05747de3194e4ad86a639995e3bafa38eabab2da1bb"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed42/isruc/recording_diagnostics.csv",
+      "sha256": "c81a288878a2b238e176f86b339f60184befd95f687bc9cefc2660f01d3fe3f2"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed42/shhs_ahi_lt5/recording_diagnostics.csv",
+      "sha256": "900a0d1bd3438eaeb3a646a03758a2f5841f46d8b180cf0ba46027d3938aa2ad"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed42/sleepedf/recording_diagnostics.csv",
+      "sha256": "8927dbc8845978f71ab6eafdf6c7aafc2c11db32807f6d4560574ffa4e38fdad"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed1337/hmc/recording_diagnostics.csv",
+      "sha256": "491c80ad24a18d49575b126f8228e4c0a1b891622b054bc3ec3bbfc726d49bf6"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed1337/isruc/recording_diagnostics.csv",
+      "sha256": "9cc9f367cba37f88875b9e5ed4065fa18366362d1392585d60bd4824345fe4ae"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed1337/shhs_ahi_lt5/recording_diagnostics.csv",
+      "sha256": "acb926f31f54b5357a3aae8e1ea49cbdacdb93145625a0b7d3e329575859c97a"
+    },
+    {
+      "path": "runs/cnn_transformer_pasf_shared_energy_multiseed/seed1337/sleepedf/recording_diagnostics.csv",
+      "sha256": "3ed2be62d2217dce1d85e6effcf570c6c541c9aba55b2f3f3ac9e19f58cbcbe0"
+    }
+  ],
+  "gamma_interpretation": "estimated state-shared residual energy / total estimated residual energy; shared component is targeted for correction under the PASF decomposition assumption",
+  "interpretation_revised": "2026-08-31",
+  "release_note": "Original statistics and input hashes retained; local path prefix removed. Upstream inputs are not bundled.",
+  "review_identifier_policy": "A consistent one-to-one review key replaces dataset recording identifiers in three CSVs. Numeric cells and row order are preserved. Job fingerprint strings are review-local labels.",
+  "input_provenance_note": "Input hashes below describe the original analysis inputs, not the relabeled review CSVs. Review payload hashes are in provenance/release_files.json."
+}

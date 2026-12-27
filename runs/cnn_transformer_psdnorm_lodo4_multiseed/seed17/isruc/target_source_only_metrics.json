@@ -1,0 +1,58 @@
+{
+  "experiment": "cnn_transformer_psdnorm_lodo4_seed17_to_isruc",
+  "protocol": "cross_dataset",
+  "device": "cuda",
+  "best_epoch": 24,
+  "target_dataset": "isruc",
+  "aggregation": "subject_mean",
+  "metrics": {
+    "accuracy": 0.7183360384397195,
+    "macro_f1": 0.6440369485286582,
+    "balanced_accuracy": 0.6742028603893425,
+    "cohen_kappa": 0.6152528589564806,
+    "per_stage_f1": {
+      "W": 0.7877578234798877,
+      "N1": 0.31434478492059953,
+      "N2": 0.722231741195492,
+      "N3": 0.6535709216345492,
+      "REM": 0.7422794714127627
+    },
+    "confusion_matrix": [
+      [
+        16765,
+        2357,
+        1480,
+        30,
+        2176
+      ],
+      [
+        836,
+        2804,
+        4938,
+        78,
+        1812
+      ],
+      [
+        356,
+        1375,
+        27520,
+        2786,
+        2367
+      ],
+      [
+        66,
+        30,
+        5843,
+        12109,
+        332
+      ],
+      [
+        206,
+        288,
+        754,
+        62,
+        12370
+      ]
+    ]
+  }
+}

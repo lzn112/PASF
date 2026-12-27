@@ -1,0 +1,21 @@
+{
+  "python": "3.9.20",
+  "os": "Windows",
+  "architecture": "AMD64",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1",
+    "matplotlib": "3.9.4",
+    "scikit-learn": "1.6.1",
+    "PyYAML": "6.0.2",
+    "torch": "2.5.1",
+    "pytest": "8.4.2",
+    "tqdm": "4.67.3",
+    "pyedflib": "0.1.42",
+    "mne": "1.8.0",
+    "openpyxl": "3.1.5",
+    "yasa": "0.6.5"
+  },
+  "note": "Observed validation environment, not a portable GPU or transitive dependency lock."
+}

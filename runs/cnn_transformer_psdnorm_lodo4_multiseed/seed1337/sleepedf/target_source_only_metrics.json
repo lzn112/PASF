@@ -1,0 +1,58 @@
+{
+  "experiment": "cnn_transformer_psdnorm_lodo4_seed1337_to_sleepedf",
+  "protocol": "cross_dataset",
+  "device": "cuda",
+  "best_epoch": 23,
+  "target_dataset": "sleepedf",
+  "aggregation": "subject_mean",
+  "metrics": {
+    "accuracy": 0.7103770070419252,
+    "macro_f1": 0.6076349763173419,
+    "balanced_accuracy": 0.6974690266561488,
+    "cohen_kappa": 0.5971793918268871,
+    "per_stage_f1": {
+      "W": 0.8546993788937312,
+      "N1": 0.3495507814354447,
+      "N2": 0.6610603654214129,
+      "N3": 0.41675341225944074,
+      "REM": 0.7561109435766801
+    },
+    "confusion_matrix": [
+      [
+        60155,
+        2295,
+        1446,
+        597,
+        1458
+      ],
+      [
+        6034,
+        6073,
+        6847,
+        767,
+        1801
+      ],
+      [
+        1656,
+        2916,
+        41090,
+        20502,
+        2968
+      ],
+      [
+        72,
+        18,
+        355,
+        12582,
+        12
+      ],
+      [
+        1690,
+        1698,
+        1999,
+        373,
+        20075
+      ]
+    ]
+  }
+}

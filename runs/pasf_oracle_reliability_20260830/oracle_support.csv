@@ -1,0 +1,9 @@
+backbone,target,n_total,n_eligible,n_min10
+cnn_transformer,hmc,146,143,139
+cnn_transformer,isruc,112,109,108
+cnn_transformer,shhs_ahi_lt5,329,329,304
+cnn_transformer,sleepedf,153,135,117
+usleep,hmc,146,143,139
+usleep,isruc,112,109,108
+usleep,shhs_ahi_lt5,329,329,304
+usleep,sleepedf,153,135,117

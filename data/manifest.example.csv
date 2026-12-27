@@ -1,0 +1,2 @@
+path,domain,subject_id,recording_id
+data/processed/EXAMPLE_RECORD_NOT_INCLUDED.npz,hmc,EXAMPLE_SUBJECT,EXAMPLE_RECORD

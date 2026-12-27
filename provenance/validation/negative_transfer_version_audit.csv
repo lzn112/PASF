@@ -1,0 +1,5 @@
+backbone,configuration,ntr_percent,delta_f1_pp
+usleep,archived_smoothed,42.81317890023978,2.768308515376
+usleep,final_direct_residual,39.7914970904324,3.1710081763011897
+cnn_transformer,archived_smoothed,42.12616085732845,4.4045380455595
+cnn_transformer,final_direct_residual,40.17162084400456,4.60846228993002

@@ -1,0 +1,14 @@
+{
+  "source": "Manuscript Figure 1; displayed content unchanged",
+  "pdf": {
+    "path": "docs/assets/pasf-overview.pdf",
+    "sha256": "a4d3bfc69025eb1ccf2bdfcfe17245b0aba03d4363f2d369ce9e13b56a85a01e",
+    "metadata_removed": true,
+    "rendered_pixels_equal_to_original": true
+  },
+  "preview": {
+    "path": "docs/assets/pasf-overview.png",
+    "sha256": "698862adf0395a01058fd401cfb6e82877c9a04e8aec9cb92c800058922d0481",
+    "conversion": "pdftoppm -f 1 -singlefile -scale-to 2400 -png"
+  }
+}

@@ -1,0 +1,69 @@
+﻿experiment:
+  name: psdnorm_lodo4_full_isruc_shhs_sleepedf_to_hmc_usleep
+  seed: 42
+  output_dir: runs\lodo4_full_psdnorm_20260808\psdnorm_lodo4_full_isruc_shhs_sleepedf_to_hmc_usleep
+
+data:
+  train_manifests:
+    - data/manifests/isruc_c4_like_all.csv
+    - data/manifests/shhs_ahi_lt5_c4_like_all.csv
+    - data/manifests/sleepedf_all.csv
+  val_manifests: []
+  source_test_manifests: []
+  target_test_manifest: data/manifests/hmc_c4_like_all.csv
+  num_classes: 5
+  in_channels: 1
+  sampling_rate: 100
+  epoch_sec: 30
+  input_samples: 3000
+  signal_key: x
+  label_key: y
+  signal_scales:
+    sleepedf: 10000.0
+  n_periods: 35
+  sequence_stride: 35
+  train_sequence_stride: 10
+  val_sequence_stride: 35
+  test_sequence_stride: 35
+  channel_setting: single_eeg
+  target_dataset: hmc
+  source_datasets: [isruc, shhs, sleepedf]
+
+model: &model
+  name: usleep_official
+  in_channels: 1
+  num_classes: 5
+  depth: 12
+  kernel_size: 9
+  init_filters: 5
+  complexity_factor: 2.0
+  transition_window: 5
+  activation: elu
+  dense_classifier_activation: tanh
+  norm: psdnorm
+  psdnorm_filter_size: 5
+  psdnorm_num_layers: 3
+  psdnorm_momentum: 0.01
+  psdnorm_reg: 0.00001
+  psdnorm_bias_learnable: false
+  psdnorm_target_learnable: false
+  psdnorm_detrend: false
+  psdnorm_whitening: false
+train:
+  batch_size: 32
+  epochs: 21
+  lr: 0.0003
+  weight_decay: 0.0001
+  optimizer: adamw
+  scheduler: cosine
+  selection_mode: fixed_epochs
+  early_stopping_patience: 1
+  monitor: fixed_epochs
+  class_weight: balanced
+  num_workers: 4
+  device: auto
+
+eval: &eval
+  aggregation: subject_mean
+  metrics: [accuracy, macro_f1, balanced_accuracy, cohen_kappa, per_stage_f1, confusion_matrix]
+

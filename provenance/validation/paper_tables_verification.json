@@ -1,0 +1,57 @@
+{
+  "status": "manuscript_discrepancies",
+  "main_table_cells_checked": 80,
+  "main_table_mismatches": [
+    {
+      "expected": {
+        "backbone": "cnn_transformer",
+        "method": "PSDNorm",
+        "scope": "sleepedf",
+        "mean": "69.13",
+        "sd": "0.78"
+      },
+      "actual_mean": "69.26",
+      "actual_sd": "0.73"
+    },
+    {
+      "expected": {
+        "backbone": "cnn_transformer",
+        "method": "PSDNorm",
+        "scope": "four_domain_macro",
+        "mean": "70.48",
+        "sd": "0.10"
+      },
+      "actual_mean": "70.49",
+      "actual_sd": "0.09"
+    }
+  ],
+  "component_rows_checked": 8,
+  "negative_transfer_note": "Manuscript PASF NTR uses archived smoothed configuration; main BAcc uses direct residual. See docs/AUDIT.md.",
+  "negative_transfer": [
+    {
+      "backbone": "usleep",
+      "configuration": "archived_smoothed",
+      "ntr_percent": 42.81317890023978,
+      "delta_f1_pp": 2.768308515376
+    },
+    {
+      "backbone": "usleep",
+      "configuration": "final_direct_residual",
+      "ntr_percent": 39.7914970904324,
+      "delta_f1_pp": 3.1710081763011897
+    },
+    {
+      "backbone": "cnn_transformer",
+      "configuration": "archived_smoothed",
+      "ntr_percent": 42.12616085732845,
+      "delta_f1_pp": 4.4045380455595
+    },
+    {
+      "backbone": "cnn_transformer",
+      "configuration": "final_direct_residual",
+      "ntr_percent": 40.17162084400456,
+      "delta_f1_pp": 4.60846228993002
+    }
+  ],
+  "inference_rerun": false
+}
