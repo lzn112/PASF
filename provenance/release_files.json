@@ -184,13 +184,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 12922,
-      "sha256": "d03c963380b729db5cdddc2763d43f81870c91f1e2db94f485aba97f062d6133"
+      "bytes": 12941,
+      "sha256": "02968fed2f2e5e3854f1eec3477064299d63c90baa6caaff19377b5317336057"
     },
     {
       "path": "README.zh-CN.md",
-      "bytes": 9741,
-      "sha256": "5d8936df02f359a88df576552e0109517066e419f78e691207707bc9674e1d2e"
+      "bytes": 9782,
+      "sha256": "13c35d9a59ad2396a25473edb9fe3fe4981405915601945eb19c850df2bb34ae"
     },
     {
       "path": "requirements-analysis.txt",

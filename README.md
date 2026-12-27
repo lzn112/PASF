@@ -121,8 +121,8 @@ Checksums establish file identity, not scientific correctness, participant anony
 
 ## Review snapshot and result versions
 
-This is an anonymized review snapshot. No public repository URL or project-wide open-source license has been assigned. The release has passed 82 implementation/statistical tests, reproduced nine oracle/gamma CSVs with their original statistical settings, and passed local wheel build/install checks. This does not certify a clean-machine installation or a complete experiment rerun. Validation records are in [provenance/validation.json](provenance/validation.json).
+This [public repository](https://github.com/lzn112/PASF) contains the anonymized review snapshot. No project-wide open-source license has been assigned. The release has passed 82 implementation/statistical tests, reproduced nine oracle/gamma CSVs with their original statistical settings, and passed local wheel build/install checks. This does not certify a clean-machine installation or a complete experiment rerun. Validation records are in [provenance/validation.json](provenance/validation.json).
 
 The final PASF results use the historical `no_smoothing` row. Historical `pasf` / shared-energy archives use a smoothed estimator. The oracle appendix explicitly studies that smoothed estimator, while the manuscript's current main negative-transfer table also matches it and needs a version-consistency review. Two CNN--Transformer PSDNorm cells match an older four-seed subset rather than the complete five-seed outputs. These issues are preserved in [AUDIT.md](docs/AUDIT.md); the manuscript and original results have not been silently changed.
 
-Before public distribution, complete the [release checklist](docs/RELEASE_CHECKLIST.md), including software licensing, third-party attribution, data-sharing permissions and manuscript consistency.
+See the [release checklist](docs/RELEASE_CHECKLIST.md) for outstanding questions on software licensing, third-party attribution, data-sharing permissions and manuscript consistency.
