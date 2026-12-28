@@ -80,7 +80,7 @@ def main():
     main_table.to_csv(output/'main_balanced_accuracy.csv',index=False)
     components.to_csv(output/'component_balanced_accuracy.csv',index=False)
     pd.DataFrame(ntr_rows).to_csv(output/'negative_transfer_version_audit.csv',index=False)
-    expected = json.loads((ROOT/'provenance/manuscript_expected_main.json').read_text(encoding='utf-8'))
+    expected = json.loads((ROOT/'tests/fixtures/manuscript_expected_main.json').read_text(encoding='utf-8'))
     mismatches = []
     for item in expected['cells']:
         row = main_table[(main_table.backbone==item['backbone']) & (main_table.method==item['method'])

@@ -6,7 +6,7 @@ import json
 ROOT = Path(__file__).resolve().parents[1]
 
 def main():
-    manifest = json.loads((ROOT/'provenance/release_files.json').read_text(encoding='utf-8'))
+    manifest = json.loads((ROOT/'tests/fixtures/release_files.json').read_text(encoding='utf-8'))
     failed = []
     for entry in manifest['files']:
         path = (ROOT/entry['path']).resolve()

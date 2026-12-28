@@ -5,7 +5,7 @@ Completed locally:
 - [x] Separate candidate directory; original code and manuscript untouched.
 - [x] PASF-specific English/Chinese README and experiment map.
 - [x] Separate archived-statistics replay from training/inference prerequisites.
-- [x] Preserve original numeric CSVs and source hashes; record packaging changes.
+- [x] Preserve the measured values in the archived CSVs.
 - [x] Include local second-backbone dependency rather than rely on a sibling workspace.
 - [x] Omit raw EEG, model weights, private manifests, logs and unrelated projects.
 - [x] Add `.gitignore` and a file-integrity check.
@@ -26,4 +26,4 @@ Needs author/external decisions; not silently completed:
 - [ ] Inspect the final hosted version as an unauthenticated visitor, including links and downloadable files.
 - [ ] Add the actual public repository/archive URL and update manuscript reproducibility wording.
 
-There is no remote configured by this packaging task. A local Git repository or ZIP is not a published code release. `provenance/validation.json` states precisely which checks were run; passing tests does not certify the unchecked items above.
+Run the [verification commands](ANONYMOUS_REVIEW.md#reproducibility-checks) to check the bundled files and reproduce the archived statistics. The unchecked items above need separate review.

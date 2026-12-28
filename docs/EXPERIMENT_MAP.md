@@ -15,4 +15,4 @@ This map distinguishes verified statistical replay from preserved but unexecuted
 
 The bundled core retains historical package names (`tentsleep`, `physioatom_moe`) to preserve imports and serialized model compatibility. File names containing `reliability` are historical; they do not redefine gamma as confidence.
 
-The original source hashes are in `provenance/source_files.json`. Release hashes are separate because documentation, path normalization, package configuration, and the archive-input path were added during packaging. The original archive protocol's upstream input hashes remain intact even when their referenced input files are not bundled.
+The archive protocol retains the hashes of the original experiment inputs. To check the files included here, run `python scripts/verify_release.py`.

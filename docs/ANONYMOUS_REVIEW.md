@@ -26,7 +26,7 @@ does not reconcile the scientific discrepancies recorded in [AUDIT.md](AUDIT.md)
 - Third-party code attributions and license notices are preserved. Names in
   those notices credit upstream software; removing them would lose attribution.
 
-## Reproducibility and provenance
+## Reproducibility checks
 
 After installing the documented dependencies, run from this directory:
 
@@ -37,11 +37,9 @@ python scripts/reproduce_archived_results.py --plots
 python -m pytest -q
 ```
 
-`provenance/release_files.json` hashes the files in this review snapshot, excluding
-the manifest itself. Original input hashes retained in experiment protocols
-describe the historical experiment inputs, not the relabeled review CSVs.
-`provenance/source_files.json` distinguishes upstream, local release, and review
-hashes. Identifier changes do not claim to reproduce inaccessible raw data.
+The integrity check reads `tests/fixtures/release_files.json`. It covers every
+tracked file except the manifest itself. Input hashes in experiment protocols
+refer to the original inputs before recording identifiers were replaced.
 
 Archive replay reconstructs nine CSVs and four diagnostic plots from the bundled
 observations. It does not rerun training or model inference. The main-table check

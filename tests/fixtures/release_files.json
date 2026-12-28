@@ -84,8 +84,8 @@
     },
     {
       "path": "docs/ANONYMOUS_REVIEW.md",
-      "bytes": 3608,
-      "sha256": "0432fa1f1cb79ae3cf5f2cb6ea35078c5d13bca8ae4acc2b55b6223ccdac8f88"
+      "bytes": 3439,
+      "sha256": "9925fd3623d9b56240b561c25be47413ec157f5aaa50c8d92c0d19c7c34f4c7d"
     },
     {
       "path": "docs/assets/pasf-overview.pdf",
@@ -99,13 +99,13 @@
     },
     {
       "path": "docs/AUDIT.md",
-      "bytes": 6024,
-      "sha256": "d63461ba4476f9eed2f22f8076142c7e9b540e53390db9c3cc661b03ef82e333"
+      "bytes": 5745,
+      "sha256": "7f43f8b50a6f1cd70e197d3ad99c291b9baf0f8ac597ac9eedf13717ec59fc2f"
     },
     {
       "path": "docs/EXPERIMENT_MAP.md",
-      "bytes": 2688,
-      "sha256": "abdf64bc98d17f9c7fbd1e27b788f72ae5b8e0375714515b06ebcbef89bf30a0"
+      "bytes": 2497,
+      "sha256": "3481d1da10829442fa4cded79860a083c4a7d0de6efc84b812b8990762460da6"
     },
     {
       "path": "docs/FULL_EXPERIMENTS.md",
@@ -114,8 +114,8 @@
     },
     {
       "path": "docs/RELEASE_CHECKLIST.md",
-      "bytes": 2140,
-      "sha256": "343a49146e7f8e29a248b94a8cc1bcf4c70bbcd521ad58c625c6cf3956eda098"
+      "bytes": 2061,
+      "sha256": "cb98054d9cae6ee532d2ad2029d6a472cf6e67a22436b375595327f07d56695b"
     },
     {
       "path": "LICENSE_NOTICE.md",
@@ -123,59 +123,9 @@
       "sha256": "3051b8d2dfde7129ceec5cd5d5097e5fd0a46d11a259c7d254728bb924f5ffe8"
     },
     {
-      "path": "provenance/anonymity_audit.json",
-      "bytes": 1134,
-      "sha256": "2b65fa602673231d36809e2972a6dee0666b9b3f37a00eb1f060389a59587f1c"
-    },
-    {
-      "path": "provenance/environment.json",
-      "bytes": 515,
-      "sha256": "2f8038036563d968922fc65b43eb7917d1bbdf2fc838248583ac42975b05a896"
-    },
-    {
-      "path": "provenance/manuscript_expected_main.json",
+      "path": "tests/fixtures/manuscript_expected_main.json",
       "bytes": 12078,
       "sha256": "3c691b04f89e46734c035b40de97d539668e33ba623afcca2036c0eb98fed80b"
-    },
-    {
-      "path": "provenance/original_psdnorm_paired_coverage.csv",
-      "bytes": 704,
-      "sha256": "ff32241fc0f75a9f1e638263db368fd830be1319e2c6b7d6fae9d11b19f07dab"
-    },
-    {
-      "path": "provenance/original_psdnorm_paired_coverage.json",
-      "bytes": 439,
-      "sha256": "6e648c0af2ef9cb26b89a0fab95049a0946e7a2094f577ca10d7e958c2be0cee"
-    },
-    {
-      "path": "provenance/paper_figures.json",
-      "bytes": 513,
-      "sha256": "2e68315b38b55b7ea8f80bb55edb551cc1de1846b70146ff391f4a484c3ac820"
-    },
-    {
-      "path": "provenance/source_files.json",
-      "bytes": 116404,
-      "sha256": "e451bd2d4d6e2ac2404fd5eea5ea80aa456aac15c5f718531553d2a2021364d4"
-    },
-    {
-      "path": "provenance/validation/negative_transfer_version_audit.csv",
-      "bytes": 316,
-      "sha256": "e3a85d96dca8c9a17f4dacfdfce459d02a94afba88cc082745b68514ddd72989"
-    },
-    {
-      "path": "provenance/validation/oracle_replay_verification.json",
-      "bytes": 1052,
-      "sha256": "7a1c85daa1efb887cff04c75cc895d2856d3737be76a5aad62455bff02d0b94b"
-    },
-    {
-      "path": "provenance/validation/paper_tables_verification.json",
-      "bytes": 1562,
-      "sha256": "b654e1c1b8976d02bd5f6acac746be8cc10b5c336a30f36a371a4221c15b16dd"
-    },
-    {
-      "path": "provenance/validation.json",
-      "bytes": 3020,
-      "sha256": "80b4ea03ae866199aae7fbf751daddd8e6b1946d186a941eeb64d531e81d3657"
     },
     {
       "path": "pyproject.toml",
@@ -184,13 +134,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 12941,
-      "sha256": "02968fed2f2e5e3854f1eec3477064299d63c90baa6caaff19377b5317336057"
+      "bytes": 12665,
+      "sha256": "db4db2e17893c122714526fa7734b574fc4ba4c0386a7969b767340296794911"
     },
     {
       "path": "README.zh-CN.md",
-      "bytes": 9782,
-      "sha256": "13c35d9a59ad2396a25473edb9fe3fe4981405915601945eb19c850df2bb34ae"
+      "bytes": 9676,
+      "sha256": "3d304d64c9ff5ef1162c2516d6e6444f7aaea6033d416650b272bcf6f0c61697"
     },
     {
       "path": "requirements-analysis.txt",
@@ -589,8 +539,8 @@
     },
     {
       "path": "runs/pasf_oracle_reliability_20260830/protocol.json",
-      "bytes": 10758,
-      "sha256": "7525aca38c497521bd16c4c729e247569281edee4a0a8df3cdc1d18a406917ae"
+      "bytes": 10762,
+      "sha256": "524c1576cdeb95ef78077fd5b22b7759efcedd9633aa1e5505ee5cc6c3611c90"
     },
     {
       "path": "runs/pasf_oracle_reliability_20260830/reliability_by_recording.csv",
@@ -774,8 +724,8 @@
     },
     {
       "path": "scripts/reproduce_paper_tables.py",
-      "bytes": 7252,
-      "sha256": "88af7c474549c33493864af95c4abba2da9a1946d53ea6cd53553cb7cfa98070"
+      "bytes": 7256,
+      "sha256": "652bd2e230389b4ce553d9061818aa4939254ba3745ba5b22d2b30ea0f7397e2"
     },
     {
       "path": "scripts/run_cnn_transformer_lodo4_multiseed.py",
@@ -934,8 +884,8 @@
     },
     {
       "path": "scripts/verify_release.py",
-      "bytes": 839,
-      "sha256": "b5b09ea6d55628d8cec6f5c6a72106f7fb457b37c118415f6eacc73e7cb09a4e"
+      "bytes": 843,
+      "sha256": "6defd748cd9c772c71f198afeca3ec1d71cc52aa16393831b67273b9ddb70ea7"
     },
     {
       "path": "src/physioatom_moe/__init__.py",

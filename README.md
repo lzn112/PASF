@@ -93,7 +93,7 @@ python -m pip install --no-deps -e .
 python -m pytest -q
 ```
 
-The editable install includes both `tentsleep` and the local `physioatom_moe` dependency used by the CNN--Transformer. The prior dependency on a neighboring workspace is removed. Choose an appropriate PyTorch build for the host; the supplied environment snapshot records what was actually tested, not a guarantee of GPU portability.
+The editable install includes both `tentsleep` and the local `physioatom_moe` dependency used by the CNN--Transformer. The prior dependency on a neighboring workspace is removed. Choose a PyTorch build compatible with your hardware and CUDA version.
 
 | Location | Purpose |
 |---|---|
@@ -104,8 +104,7 @@ The editable install includes both `tentsleep` and the local `physioatom_moe` de
 | `scripts/run_pasf_oracle_state.py` | Label-using oracle diagnostic; requires external experiment inputs |
 | `configs/` | Selected LODO training configurations and referenced TTA settings |
 | `runs/` | Explicitly selected archived CSVs, protocols and small baseline metric JSONs |
-| `tests/` | Estimator, statistics, model/configuration, and archive-integrity tests |
-| `provenance/` | Source-file hashes, release hashes, manuscript numeric expectations, validation records |
+| `tests/` | Implementation tests and reference files for integrity and table checks |
 
 For training, data preparation, and inference prerequisites, follow [FULL_EXPERIMENTS.md](docs/FULL_EXPERIMENTS.md). Historical runners are retained for traceability, but their default paths may refer to experiment artifacts absent from this release; use explicit inputs and separate output directories.
 
@@ -121,7 +120,7 @@ Checksums establish file identity, not scientific correctness, participant anony
 
 ## Review snapshot and result versions
 
-This [public repository](https://github.com/lzn112/PASF) contains the anonymized review snapshot. No project-wide open-source license has been assigned. The release has passed 82 implementation/statistical tests, reproduced nine oracle/gamma CSVs with their original statistical settings, and passed local wheel build/install checks. This does not certify a clean-machine installation or a complete experiment rerun. Validation records are in [provenance/validation.json](provenance/validation.json).
+This [public repository](https://github.com/lzn112/PASF) contains the anonymized review snapshot. No project-wide open-source license has been assigned. The release has passed 82 implementation/statistical tests, reproduced nine oracle/gamma CSVs with their original statistical settings, and passed local wheel build/install checks. This does not certify a clean-machine installation or a complete experiment rerun.
 
 The final PASF results use the historical `no_smoothing` row. Historical `pasf` / shared-energy archives use a smoothed estimator. The oracle appendix explicitly studies that smoothed estimator, while the manuscript's current main negative-transfer table also matches it and needs a version-consistency review. Two CNN--Transformer PSDNorm cells match an older four-seed subset rather than the complete five-seed outputs. These issues are preserved in [AUDIT.md](docs/AUDIT.md); the manuscript and original results have not been silently changed.
 

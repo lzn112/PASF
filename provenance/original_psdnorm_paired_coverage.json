@@ -1,6 +1,0 @@
-{
-  "source_relative_path": "runs/cnn_transformer_pasf_paired_recording_stats/paired_metrics_by_seed_recording.csv",
-  "source_sha256": "abd905e45a9e123622d6add58c39d1c8568a59ae35cc70367bf02d3660348d03",
-  "operation": "Filter baseline=psdnorm, group by seed/target, count rows and average balanced_accuracy_baseline",
-  "note": "Historical paired archive lacks seed1337/sleepedf. Current source metric JSONs include all 20 jobs."
-}

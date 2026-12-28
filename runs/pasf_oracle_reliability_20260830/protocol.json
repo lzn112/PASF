@@ -218,5 +218,5 @@
   "interpretation_revised": "2026-08-31",
   "release_note": "Original statistics and input hashes retained; local path prefix removed. Upstream inputs are not bundled.",
   "review_identifier_policy": "A consistent one-to-one review key replaces dataset recording identifiers in three CSVs. Numeric cells and row order are preserved. Job fingerprint strings are review-local labels.",
-  "input_provenance_note": "Input hashes below describe the original analysis inputs, not the relabeled review CSVs. Review payload hashes are in provenance/release_files.json."
+  "input_provenance_note": "Input hashes below describe the original analysis inputs, not the relabeled review CSVs. Review payload hashes are in tests/fixtures/release_files.json."
 }
