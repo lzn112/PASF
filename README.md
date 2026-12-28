@@ -1,10 +1,8 @@
 # PASF: Persistent Spectral Shift Estimation for Sleep Staging
 
-> **Anonymous review snapshot.** Author-environment traces and PDF authoring metadata have been removed. Recording identifiers use consistent review-local keys; numerical observations are unchanged. See [review notes](docs/ANONYMOUS_REVIEW.md).
-
 **Recording-level input adaptation for cross-dataset sleep staging, using a frozen classifier and source state templates.**
 
-[中文](README.zh-CN.md) · [Method](#how-pasf-works) · [Results](#benchmark-and-results) · [Quick start](#quick-start-no-eeg-or-gpu-required) · [Experiment map](docs/EXPERIMENT_MAP.md)
+[中文](README.zh-CN.md) · [Method](#how-pasf-works) · [Results](#benchmark-and-results) · [Figures](#figures-2-and-3-from-the-paper) · [Quick start](#quick-start-no-eeg-or-gpu-required) · [Experiment map](docs/EXPERIMENT_MAP.md)
 
 This project implements **PASF**, the method studied in *From Spectral Alignment to Persistent Spectral Shift Estimation for Cross-Domain Sleep Staging*. PASF estimates the component of a target recording's spectral discrepancy that recurs across sleep stages, then corrects that component before classification. It adapts the input signal without updating the model parameters or using target labels.
 
@@ -54,6 +52,22 @@ The two backbones are **U-Sleep** and a **single-EEG SleepBand-based CNN--Transf
 
 These values are domain-macro balanced accuracy: average the four domains within each seed, then report the mean and sample SD across five seeds. They are reproduced from the bundled seed/domain metrics by `scripts/reproduce_paper_tables.py`. Average improvements do not imply improvement for every recording; negative transfer and dataset dependence remain limitations. Full table mappings and known manuscript discrepancies are documented in the [experiment map](docs/EXPERIMENT_MAP.md) and [audit](docs/AUDIT.md).
 
+## Figures 2 and 3 from the paper
+
+The revised manuscript uses a **20 dB** correction limit. The archived experiments and script defaults here use **12 dB**. The replay commands below check the archived results.
+
+### Figure 2 · Spectral shifts across sleep stages
+
+![Residuals across stages and recordings, held-out stage prediction, and controlled distortions](docs/assets/cross-state-persistence.png)
+
+Panels A–C compare spectral residuals within and across recordings and test generalization to a held-out stage. Panels D–F measure sensitivity to stage composition, correction error and classification benefit. [View Figure 2 as a PDF](docs/assets/cross-state-persistence.pdf)
+
+### Figure 3 · Spectral correction in one recording
+
+![Source templates, probability-weighted residuals, shared component and corrected N2 residual](docs/assets/spectral-correction.png)
+
+The first three panels trace the correction from source templates to stage residuals and their shared component. Panel D compares the N2 residual before and after correction. [View Figure 3 as a PDF](docs/assets/spectral-correction.pdf)
+
 ## What you can do with this repository
 
 - Inspect the direct-residual estimator and phase-preserving correction implementation.
@@ -61,11 +75,13 @@ These values are domain-macro balanced accuracy: average the four domains within
 - Reproduce the archived oracle/gamma diagnostic statistics and plots. These particular diagnostics use the historical **smoothed** configuration.
 - Run the implementation tests, or prepare source training and target inference with your own authorized data and the required artifacts.
 
-This local candidate includes code, selected configurations and derived results. Raw EEG, exact cohort manifests, model checkpoints, source-template artifacts and epoch predictions are not bundled. The following quick start is **statistical replay**, not a rerun of training or target inference. See [full experiment instructions](docs/FULL_EXPERIMENTS.md) for those prerequisites.
+This repository includes code, selected configurations and derived results. Raw EEG, exact cohort manifests, model checkpoints, source-template artifacts and epoch predictions are not bundled. The following quick start is **statistical replay**, not a rerun of training or target inference. See [full experiment instructions](docs/FULL_EXPERIMENTS.md) for those prerequisites.
 
 ## Quick start: no EEG or GPU required
 
 Run from this repository root in a Python environment. The verified environment uses CPython 3.9.20; the pinned analysis requirements correspond to that environment. Other Python/package versions have not been certified.
+
+Use Python 3.9.20 with the pinned dependencies below for statistical replay. A run with Python 3.13.5, NumPy 2.1.3 and pandas 2.2.3 produced differences in the archived statistics.
 
 ```bash
 python -m pip install -r requirements-analysis.txt
@@ -124,4 +140,4 @@ This [public repository](https://github.com/lzn112/PASF) contains the anonymized
 
 The final PASF results use the historical `no_smoothing` row. Historical `pasf` / shared-energy archives use a smoothed estimator. The oracle appendix explicitly studies that smoothed estimator, while the manuscript's current main negative-transfer table also matches it and needs a version-consistency review. Two CNN--Transformer PSDNorm cells match an older four-seed subset rather than the complete five-seed outputs. These issues are preserved in [AUDIT.md](docs/AUDIT.md); the manuscript and original results have not been silently changed.
 
-See the [release checklist](docs/RELEASE_CHECKLIST.md) for outstanding questions on software licensing, third-party attribution, data-sharing permissions and manuscript consistency.
+See the [licensing notice](LICENSE_NOTICE.md) for third-party code and data usage restrictions.
